@@ -1,5 +1,5 @@
 # decouverte-github
-mon premier AaA dépôt gitHub
+mon premier dépôt gitHub
  Ceci est un dépôt pour tester Git/Github
 Je découvre au passage le format `Markdown` qui est souvent utilisé pour rédiger un Readme.
 Ce format n’est **pas une obligation**, mais il offre les **avantages** suivants :
